@@ -234,3 +234,5 @@ def decode(image, symbols=None):
                 results.extend(_decode_symbols(_symbols_for_image(img)))
 
     return results
+
+# updated 2021-05-01T18:27:14
